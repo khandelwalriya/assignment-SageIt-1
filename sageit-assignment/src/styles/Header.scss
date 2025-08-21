@@ -1,0 +1,72 @@
+.top-section {
+    background-color: rgba(30, 40, 50, 0.05);
+    
+    .headerContainer {
+         
+        display: flex;
+        border-bottom: 1px solid #E3E3E3;
+        padding: 20px 0;
+        margin-bottom: 20px;
+        .left {
+            display: flex;
+            flex: 1;
+            justify-content: space-between;
+            .search-icon {
+                width: 20px;
+            }
+        }
+        .right {
+            display: flex;
+            flex: 1;
+            margin: auto;
+            color: #000;
+            font-size: 18px;
+            justify-content: end;
+            div {
+                margin-right: 20px;
+                .text-content {
+                    margin: 0 8px;
+                    vertical-align: text-bottom;
+                }
+            }
+        }
+    }
+    .navbar-container {
+        color: #000;
+        display: flex;
+        justify-content: space-between;
+        font-size: 16px;
+        
+    }
+    .banner {
+        padding: 40px 0 20px;
+        color: #000;
+        display: flex;
+        align-items: center;
+        gap: 50px;
+        .left {
+                display: flex;
+                flex-direction: column;
+                 gap: 30px;
+
+            div:first-child {
+                font-size: 74px;
+                line-height: 55px;
+                font-weight: 300;
+            }
+            div:nth-child(2) {
+                font-size: 30px;
+                line-height: 55px;
+                font-weight: 200;
+            }
+            .shop-now-button {
+                border-radius: 0;
+                 width: fit-content;
+            }
+        }
+    }
+}
+.max-width-1320{
+    max-width: 1320px;
+    margin: 0 auto;
+}

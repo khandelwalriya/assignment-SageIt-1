@@ -1,0 +1,67 @@
+.brandlist-container  {
+    display: flex;
+    padding: 40px 0;
+    justify-content: space-between;
+}
+.products-image-container {
+    display: flex;
+    .text  {
+        color: black;
+        writing-mode: vertical-lr;
+        transform: rotate(180deg);
+        font-size: 34px;
+        align-self: center;
+    }
+    .product-images {
+        display: flex;
+        gap:10px;
+        align-items: center;
+        .large-image {
+            height: 648px;
+            width: 648px;
+        }
+        .small-image-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            grid-template-rows: 1fr 1fr;
+            gap: 10px;
+            div {
+                width: 312px;
+                position: relative;
+            }
+
+        }
+        img + div.status-badge {
+            position: absolute;
+            color: white;
+            width: fit-content;
+            padding: 0 10px;
+            top:50px;
+            &.sale {
+                background-color: black;
+            }
+            &.hot {
+                background-color: orange;
+            }
+        }
+        
+    }
+}
+.tabs {
+    display: flex;
+    justify-content: flex-start;
+    min-width: 100px;
+    div {
+        padding: 10px;
+        color: rgba(0, 0, 0, 0.5);
+        &.active {
+            color: black;
+        }
+    }
+}
+.product-description-box {
+    color: black;
+    .gray-text {
+        color: rgba(0, 0, 0, 0.5);
+    }
+}
